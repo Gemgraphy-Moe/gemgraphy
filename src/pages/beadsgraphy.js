@@ -177,6 +177,16 @@ export function renderBeadsgraphy(t) {
       </div>
     </section>
 
+    <section class="section section--alt">
+      <div class="container container--narrow text-center fade-in">
+        <h2 class="heading-2 heading-jp">${b.associationTitle}</h2>
+        <hr class="divider divider--center" />
+        <p class="prose__paragraph"><a href="#/association" class="cta-link">${b.associationLink} →</a></p>
+        <p class="prose__paragraph"><a href="https://rarurie07.wixsite.com/my-site/services-7" target="_blank" rel="noopener noreferrer" class="cta-link">${b.individualLink} →</a></p>
+        <small>${b.salesNote}</small>
+      </div>
+    </section>
+
     <!-- CTA -->
     <section class="section">
       <div class="container container--narrow text-center fade-in">

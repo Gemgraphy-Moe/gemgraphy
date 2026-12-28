@@ -10,6 +10,7 @@ import { renderHome } from './pages/home.js';
 import { renderSoshokuSho } from './pages/soshoku-sho.js';
 import { renderGemgraphy } from './pages/gemgraphy.js';
 import { renderBeadsgraphy } from './pages/beadsgraphy.js';
+import { renderAssociation } from './pages/association.js';
 import { renderArtist } from './pages/artist.js';
 import { renderGallery, initGallery } from './pages/gallery.js';
 import { renderContact } from './pages/contact.js';
@@ -24,6 +25,7 @@ const routes = {
   '#/soshoku-sho': renderSoshokuSho,
   '#/gemgraphy': renderGemgraphy,
   '#/beadsgraphy': renderBeadsgraphy,
+  '#/association': renderAssociation,
   '#/artist': renderArtist,
   '#/gallery': renderGallery,
   '#/contact': renderContact,

@@ -70,7 +70,7 @@ export function renderSoshokuSho(t) {
     <!-- Photo Break 1 -->
     <section class="photo-break photo-break--tall fade-in">
       <div class="photo-break__image">
-        <img src="${import.meta.env.BASE_URL}image/Soshoku-sho/Soshoku-sho-01.jpg" alt="装飾書の世界" loading="lazy" />
+        <img src="${import.meta.env.BASE_URL}image/Soshoku-sho/Soshoku-sho-01.jpg" alt="装飾書®の世界" loading="lazy" />
       </div>
     </section>
 
@@ -105,10 +105,10 @@ export function renderSoshokuSho(t) {
       <div class="container">
         <div class="content-block fade-in">
           <div class="content-block__image">
-            <img src="${import.meta.env.BASE_URL}image/Soshoku-sho/Gemgraphy.JPG" alt="Gemgraphy" loading="lazy" />
+            <img src="${import.meta.env.BASE_URL}image/Soshoku-sho/Gemgraphy.JPG" alt="Gemgraphy®" loading="lazy" />
           </div>
           <div class="content-block__text">
-            <p class="text-overline">Gemgraphy</p>
+            <p class="text-overline">Gemgraphy®</p>
             <h3 class="heading-3">${s.gemgraphyTitle}</h3>
             <hr class="divider" />
             <p class="text-body">${nl(s.gemgraphyDesc)}</p>
@@ -197,8 +197,8 @@ export function renderSoshokuSho(t) {
       <div class="container">
         <div class="nav-cards fade-in">
           <a href="#/gemgraphy" class="nav-card">
-            <p class="text-overline">Gemgraphy</p>
-            <h3 class="heading-3 heading-en">Gemgraphy</h3>
+            <p class="text-overline">Gemgraphy®</p>
+            <h3 class="heading-3 heading-en">Gemgraphy®</h3>
             <span class="nav-card__link">${s.learnMore} →</span>
           </a>
           <a href="#/beadsgraphy" class="nav-card">

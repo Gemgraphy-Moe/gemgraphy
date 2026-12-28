@@ -1,4 +1,4 @@
-(function(){const e=document.createElement("link").relList;if(e&&e.supports&&e.supports("modulepreload"))return;for(const t of document.querySelectorAll('link[rel="modulepreload"]'))r(t);new MutationObserver(t=>{for(const i of t)if(i.type==="childList")for(const l of i.addedNodes)l.tagName==="LINK"&&l.rel==="modulepreload"&&r(l)}).observe(document,{childList:!0,subtree:!0});function s(t){const i={};return t.integrity&&(i.integrity=t.integrity),t.referrerPolicy&&(i.referrerPolicy=t.referrerPolicy),t.crossOrigin==="use-credentials"?i.credentials="include":t.crossOrigin==="anonymous"?i.credentials="omit":i.credentials="same-origin",i}function r(t){if(t.ep)return;t.ep=!0;const i=s(t);fetch(t.href,i)}})();function y(a,e){const s=[{path:"#/",key:"home"},{path:"#/soshoku-sho",key:"soshokuSho"},{path:"#/gemgraphy",key:"gemgraphy"},{path:"#/beadsgraphy",key:"beadsgraphy"},{path:"#/artist",key:"artist"},{path:"#/gallery",key:"gallery"},{path:"#/contact",key:"contact"}],r=s.map(t=>`<a href="${t.path}" class="header__nav-link ${e===t.path?"header__nav-link--active":""}">${a.nav[t.key]}</a>`).join("");return s.map(t=>`<a href="${t.path}" class="mobile-nav__link">${a.nav[t.key]}</a>`).join(""),`
+(function(){const e=document.createElement("link").relList;if(e&&e.supports&&e.supports("modulepreload"))return;for(const t of document.querySelectorAll('link[rel="modulepreload"]'))r(t);new MutationObserver(t=>{for(const i of t)if(i.type==="childList")for(const l of i.addedNodes)l.tagName==="LINK"&&l.rel==="modulepreload"&&r(l)}).observe(document,{childList:!0,subtree:!0});function s(t){const i={};return t.integrity&&(i.integrity=t.integrity),t.referrerPolicy&&(i.referrerPolicy=t.referrerPolicy),t.crossOrigin==="use-credentials"?i.credentials="include":t.crossOrigin==="anonymous"?i.credentials="omit":i.credentials="same-origin",i}function r(t){if(t.ep)return;t.ep=!0;const i=s(t);fetch(t.href,i)}})();function y(a,e){const s=[{path:"#/",key:"home"},{path:"#/soshoku-sho",key:"soshokuSho"},{path:"#/gemgraphy",key:"gemgraphy"},{path:"#/beadsgraphy",key:"beadsgraphy"},{path:"#/association",key:"association"},{path:"#/artist",key:"artist"},{path:"#/gallery",key:"gallery"},{path:"#/contact",key:"contact"}],r=s.map(t=>`<a href="${t.path}" class="header__nav-link ${e===t.path?"header__nav-link--active":""}">${a.nav[t.key]}</a>`).join("");return s.map(t=>`<a href="${t.path}" class="mobile-nav__link">${a.nav[t.key]}</a>`).join(""),`
     <div class="header__inner">
       <a href="#/" class="header__logo">Gemgraphy</a>
       <nav class="header__nav" id="desktop-nav">
@@ -12,7 +12,7 @@
       </button>
     </div>
   `}function u(a,e){return`
-    ${[{path:"#/",key:"home"},{path:"#/soshoku-sho",key:"soshokuSho"},{path:"#/gemgraphy",key:"gemgraphy"},{path:"#/beadsgraphy",key:"beadsgraphy"},{path:"#/artist",key:"artist"},{path:"#/gallery",key:"gallery"},{path:"#/contact",key:"contact"}].map(t=>`<a href="${t.path}" class="mobile-nav__link">${a.nav[t.key]}</a>`).join("")}
+    ${[{path:"#/",key:"home"},{path:"#/soshoku-sho",key:"soshokuSho"},{path:"#/gemgraphy",key:"gemgraphy"},{path:"#/beadsgraphy",key:"beadsgraphy"},{path:"#/association",key:"association"},{path:"#/artist",key:"artist"},{path:"#/gallery",key:"gallery"},{path:"#/contact",key:"contact"}].map(t=>`<a href="${t.path}" class="mobile-nav__link">${a.nav[t.key]}</a>`).join("")}
     <button class="header__lang-toggle" id="lang-toggle-mobile">${a.langToggle}</button>
   `}function f(){const a=document.getElementById("site-header");if(!a)return;const e=()=>{window.scrollY>40?a.classList.add("header--scrolled"):a.classList.remove("header--scrolled")};window.addEventListener("scroll",e,{passive:!0}),e()}function $(){const a=document.getElementById("mobile-menu-btn"),e=document.getElementById("mobile-nav");!a||!e||(a.addEventListener("click",()=>{a.classList.toggle("header__menu-btn--open"),e.classList.toggle("mobile-nav--open"),document.body.style.overflow=e.classList.contains("mobile-nav--open")?"hidden":""}),e.querySelectorAll(".mobile-nav__link").forEach(s=>{s.addEventListener("click",()=>{a.classList.remove("header__menu-btn--open"),e.classList.remove("mobile-nav--open"),document.body.style.overflow=""})}))}function b(a){return`
     <div class="container">
@@ -36,6 +36,7 @@
           <a href="#/soshoku-sho" class="footer__link">${a.nav.soshokuSho}</a>
           <a href="#/gemgraphy" class="footer__link">${a.nav.gemgraphy}</a>
           <a href="#/beadsgraphy" class="footer__link">${a.nav.beadsgraphy}</a>
+          <a href="#/association" class="footer__link">${a.nav.association}</a>
           <a href="#/gallery" class="footer__link">${a.nav.gallery}</a>
         </div>
         <div>
@@ -82,7 +83,7 @@
         <div class="pillars">
           <a href="#/soshoku-sho" class="pillar fade-in fade-in--delay-1">
             <div class="pillar__image-wrap">
-              <img src="/image/top/soshoku-sho.JPG" alt="装飾書" />
+              <img src="/image/top/soshoku-sho.JPG" alt="装飾書®" />
             </div>
             <p class="text-overline pillar__overline">${a.home.pillar1Overline}</p>
             <h3 class="heading-3 pillar__title">${a.home.pillar1Title}</h3>
@@ -90,7 +91,7 @@
           </a>
           <a href="#/gemgraphy" class="pillar fade-in fade-in--delay-2">
             <div class="pillar__image-wrap">
-              <img src="/image/top/gemgraphy.JPG" alt="Gemgraphy" />
+              <img src="/image/top/gemgraphy.JPG" alt="Gemgraphy®" />
             </div>
             <p class="text-overline pillar__overline">${a.home.pillar2Overline}</p>
             <h3 class="heading-3 pillar__title">${a.home.pillar2Title}</h3>
@@ -116,12 +117,12 @@
         <a href="#/contact" class="cta-btn">${a.nav.contact}</a>
       </div>
     </section>
-  `}function k(a){const e=a.soshokuSho,s=n=>n.replace(/\n/g,"<br>"),t=[{title:e.feat1Title,desc:e.feat1Desc},{title:e.feat2Title,desc:e.feat2Desc},{title:e.feat3Title,desc:e.feat3Desc},{title:e.feat4Title,desc:e.feat4Desc}].map((n,p)=>`
+  `}function k(a){const e=a.soshokuSho,s=o=>o.replace(/\n/g,"<br>"),t=[{title:e.feat1Title,desc:e.feat1Desc},{title:e.feat2Title,desc:e.feat2Desc},{title:e.feat3Title,desc:e.feat3Desc},{title:e.feat4Title,desc:e.feat4Desc}].map((o,p)=>`
       <div class="feature-card fade-in fade-in--delay-${p+1}">
-        <h3 class="feature-card__title">${n.title}</h3>
+        <h3 class="feature-card__title">${o.title}</h3>
         <hr class="divider" />
-        <p class="feature-card__desc text-body">${n.desc}</p>
-      </div>`).join(""),i=e.expandList.map(n=>`<li class="expand-list__item">${n}</li>`).join(""),l=e.cultureValues.map(n=>`<li class="culture-value">${n}</li>`).join("");return`
+        <p class="feature-card__desc text-body">${o.desc}</p>
+      </div>`).join(""),i=e.expandList.map(o=>`<li class="expand-list__item">${o}</li>`).join(""),l=e.cultureValues.map(o=>`<li class="culture-value">${o}</li>`).join("");return`
     <!-- Hero — Extended with lead text -->
     <section class="hero hero--page">
       <div class="hero__bg" style="background-image: url('/image/Soshoku-sho/hero.jpg');"></div>
@@ -155,7 +156,7 @@
     <!-- Photo Break 1 -->
     <section class="photo-break photo-break--tall fade-in">
       <div class="photo-break__image">
-        <img src="/image/Soshoku-sho/Soshoku-sho-01.jpg" alt="装飾書の世界" loading="lazy" />
+        <img src="/image/Soshoku-sho/Soshoku-sho-01.jpg" alt="装飾書®の世界" loading="lazy" />
       </div>
     </section>
 
@@ -190,10 +191,10 @@
       <div class="container">
         <div class="content-block fade-in">
           <div class="content-block__image">
-            <img src="/image/Soshoku-sho/Gemgraphy.JPG" alt="Gemgraphy" loading="lazy" />
+            <img src="/image/Soshoku-sho/Gemgraphy.JPG" alt="Gemgraphy®" loading="lazy" />
           </div>
           <div class="content-block__text">
-            <p class="text-overline">Gemgraphy</p>
+            <p class="text-overline">Gemgraphy®</p>
             <h3 class="heading-3">${e.gemgraphyTitle}</h3>
             <hr class="divider" />
             <p class="text-body">${s(e.gemgraphyDesc)}</p>
@@ -282,8 +283,8 @@
       <div class="container">
         <div class="nav-cards fade-in">
           <a href="#/gemgraphy" class="nav-card">
-            <p class="text-overline">Gemgraphy</p>
-            <h3 class="heading-3 heading-en">Gemgraphy</h3>
+            <p class="text-overline">Gemgraphy®</p>
+            <h3 class="heading-3 heading-en">Gemgraphy®</h3>
             <span class="nav-card__link">${e.learnMore} →</span>
           </a>
           <a href="#/beadsgraphy" class="nav-card">
@@ -294,12 +295,12 @@
         </div>
       </div>
     </section>
-  `}function w(a){const e=a.gemgraphy,s=o=>o.replace(/\n/g,"<br>"),t=[{title:e.value1Title,desc:e.value1Desc},{title:e.value2Title,desc:e.value2Desc},{title:e.value3Title,desc:e.value3Desc},{title:e.value4Title,desc:e.value4Desc},{title:e.value5Title,desc:e.value5Desc}].map((o,h)=>`
+  `}function w(a){const e=a.gemgraphy,s=c=>c.replace(/\n/g,"<br>"),t=[{title:e.value1Title,desc:e.value1Desc},{title:e.value2Title,desc:e.value2Desc},{title:e.value3Title,desc:e.value3Desc},{title:e.value4Title,desc:e.value4Desc},{title:e.value5Title,desc:e.value5Desc}].map((c,h)=>`
       <div class="feature-card fade-in fade-in--delay-${h+1}">
-        <h3 class="feature-card__title">${o.title}</h3>
+        <h3 class="feature-card__title">${c.title}</h3>
         <hr class="divider" />
-        <p class="feature-card__desc text-body">${s(o.desc)}</p>
-      </div>`).join(""),i=e.materialsList.map(o=>`<li class="expand-list__item">${o}</li>`).join(""),l=e.forList.map(o=>`<li class="expand-list__item">${o}</li>`).join(""),n=e.forUsages.map(o=>`<li class="expand-list__item">${o}</li>`).join("");return`
+        <p class="feature-card__desc text-body">${s(c.desc)}</p>
+      </div>`).join(""),i=e.materialsList.map(c=>`<li class="expand-list__item">${c}</li>`).join(""),l=e.forList.map(c=>`<li class="expand-list__item">${c}</li>`).join(""),o=e.forUsages.map(c=>`<li class="expand-list__item">${c}</li>`).join("");return`
     <!-- Hero -->
     <section class="hero hero--page">
       <div class="hero__bg" style="background-image: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=1920&q=80');"></div>
@@ -332,7 +333,7 @@
     <!-- Photo Break -->
     <section class="photo-break photo-break--tall fade-in">
       <div class="photo-break__image">
-        <img src="/image/Gemgraphy/gemgraphy-01.JPG" alt="Gemgraphy" loading="lazy" />
+        <img src="/image/Gemgraphy/gemgraphy-01.JPG" alt="Gemgraphy®" loading="lazy" />
       </div>
     </section>
 
@@ -436,7 +437,7 @@
           </ul>
           <p class="prose__paragraph" style="margin-top: var(--space-xl); font-weight: 500; color: var(--color-text);">${e.forUsagesTitle}</p>
           <ul class="expand-list">
-            ${n}
+            ${o}
           </ul>
         </div>
       </div>
@@ -450,12 +451,12 @@
         <a href="#/contact" class="cta-btn">${e.ctaLink}</a>
       </div>
     </section>
-  `}function j(a){const e=a.beadsgraphy,s=o=>o.replace(/\n/g,"<br>"),t=[{title:e.appeal1Title,desc:e.appeal1Desc},{title:e.appeal2Title,desc:e.appeal2Desc},{title:e.appeal3Title,desc:e.appeal3Desc},{title:e.appeal4Title,desc:e.appeal4Desc}].map((o,h)=>`
+  `}function j(a){const e=a.beadsgraphy,s=c=>c.replace(/\n/g,"<br>"),t=[{title:e.appeal1Title,desc:e.appeal1Desc},{title:e.appeal2Title,desc:e.appeal2Desc},{title:e.appeal3Title,desc:e.appeal3Desc},{title:e.appeal4Title,desc:e.appeal4Desc}].map((c,h)=>`
       <div class="feature-card fade-in fade-in--delay-${h+1}">
-        <h3 class="feature-card__title">${o.title}</h3>
+        <h3 class="feature-card__title">${c.title}</h3>
         <hr class="divider" />
-        <p class="feature-card__desc text-body">${s(o.desc)}</p>
-      </div>`).join(""),i=e.flowSteps.map((o,h)=>`<li class="expand-list__item">${o}</li>`).join(""),l=e.forList.map(o=>`<li class="expand-list__item">${o}</li>`).join(""),n=e.scenesList.map(o=>`<li class="expand-list__item">${o}</li>`).join("");return`
+        <p class="feature-card__desc text-body">${s(c.desc)}</p>
+      </div>`).join(""),i=e.flowSteps.map((c,h)=>`<li class="expand-list__item">${c}</li>`).join(""),l=e.forList.map(c=>`<li class="expand-list__item">${c}</li>`).join(""),o=e.scenesList.map(c=>`<li class="expand-list__item">${c}</li>`).join("");return`
     <!-- Hero -->
     <section class="hero hero--page">
       <div class="hero__bg" style="background-image: url('https://images.unsplash.com/photo-1582738411706-bfc8e691d1c2?w=1920&q=80');"></div>
@@ -567,7 +568,7 @@
             <h2 class="heading-2 heading-jp">${e.scenesTitle}</h2>
             <hr class="divider" />
             <ul class="expand-list" style="text-align: left;">
-              ${n}
+              ${o}
             </ul>
           </div>
         </div>
@@ -586,6 +587,16 @@
       </div>
     </section>
 
+    <section class="section section--alt">
+      <div class="container container--narrow text-center fade-in">
+        <h2 class="heading-2 heading-jp">${e.associationTitle}</h2>
+        <hr class="divider divider--center" />
+        <p class="prose__paragraph"><a href="#/association" class="cta-link">${e.associationLink} →</a></p>
+        <p class="prose__paragraph"><a href="https://rarurie07.wixsite.com/my-site/services-7" target="_blank" rel="noopener noreferrer" class="cta-link">${e.individualLink} →</a></p>
+        <small>${e.salesNote}</small>
+      </div>
+    </section>
+
     <!-- CTA -->
     <section class="section">
       <div class="container container--narrow text-center fade-in">
@@ -594,7 +605,45 @@
         <a href="#/contact" class="cta-btn">${e.ctaLink}</a>
       </div>
     </section>
-  `}function T(a){const e=a.artist,s=l=>(l||"").replace(/\n/g,"<br>"),r=`
+  `}function T(a){const e=a.association,s=t=>t.map(i=>`<li class="expand-list__item">${i}</li>`).join(""),r=e.info.map(([t,i])=>`<tr><th scope="row">${t}</th><td>${i}</td></tr>`).join("");return`
+    <section class="hero hero--page">
+      <div class="hero__bg" style="background-image: url('/image/Beadsgraphy/beadsgraphy-02.jpeg');"></div>
+      <div class="hero__overlay"></div>
+      <div class="hero__content"><h1 class="hero__title heading-jp">${e.heroTitle}</h1><div class="hero__divider"></div><p class="hero__lead">${e.heroLead}</p></div>
+    </section>
+    <section class="section"><div class="container container--narrow">
+      <div class="section__header fade-in"><h2 class="heading-2 heading-jp">${e.aboutTitle}</h2><hr class="divider divider--center" /></div>
+      <div class="prose fade-in"><p class="prose__paragraph">${e.about}</p></div>
+    </div></section>
+    <section class="section section--alt"><div class="container container--narrow">
+      <div class="section__header fade-in"><h2 class="heading-2 heading-jp">${e.scenesTitle}</h2><hr class="divider divider--center" /></div>
+      <ul class="expand-list fade-in">${s(e.scenes)}</ul>
+    </div></section>
+    <section class="section"><div class="container">
+      <div class="section__header fade-in"><h2 class="heading-2 heading-jp">${e.coursesTitle}</h2><hr class="divider divider--center" /></div>
+      <div class="feature-grid">
+        <article class="feature-card association-course fade-in"><h3 class="feature-card__title">${e.designerTitle}</h3><hr class="divider" />
+          <p class="text-body">${e.designerTime}<br>${e.designerPrice}</p><ul class="expand-list">${s(e.designerParts)}</ul>
+          <p class="text-body">${e.designerIncluded}</p><p class="text-body">${e.designerOnline}</p><p class="text-body">${e.designerAfter}</p>
+        </article>
+        <article class="feature-card association-course fade-in"><h3 class="feature-card__title">${e.creatorTitle}</h3><hr class="divider" />
+          <p class="text-body">${e.creatorTime}<br>${e.creatorPrice}</p><ul class="expand-list">${s(e.creatorParts)}</ul>
+          <p class="text-body">${e.creatorIncluded}</p><p class="text-body">${e.creatorSupport}</p><p class="text-body">${e.creatorAfter}</p><p class="text-body">${e.creatorDiscount}</p>
+        </article>
+      </div>
+      <div class="association-benefits text-center fade-in"><h3 class="feature-card__title">${e.memberTitle}</h3><ul class="expand-list">${s(e.memberBenefits)}</ul></div>
+      <p class="association-note text-body">${e.courseNote}</p>
+    </div></section>
+    <section class="section section--alt"><div class="container container--narrow text-center fade-in">
+      <h2 class="heading-2 heading-jp">${e.workshopTitle}</h2><hr class="divider divider--center" />
+      <p class="text-body">${e.workshopAudience}</p><p class="text-body">${e.workshopDetails}</p><p class="text-body">${e.workshopArea}</p>
+    </div></section>
+    <section class="section"><div class="container container--narrow">
+      <div class="section__header fade-in"><h2 class="heading-2 heading-jp">${e.infoTitle}</h2><hr class="divider divider--center" /></div>
+      <table class="association-info fade-in"><tbody>${r}</tbody></table>
+    </div></section>
+    <section class="section section--dark"><div class="container container--narrow text-center fade-in"><a href="#/contact" class="cta-btn">${e.cta}</a></div></section>
+  `}function B(a){const e=a.artist,s=l=>(l||"").replace(/\n/g,"<br>"),r=`
     <section class="artist-block fade-in">
       <div class="container container--narrow">
         <div class="artist-block__header">
@@ -684,8 +733,8 @@
 
     <!-- Closing -->
     ${i}
-  `}function B(a){const r=[{year:2026,files:["2026-01.JPG","2026-02.JPG","2026-03.jpg"]},{year:2025,files:["2025-02.jpg","2025-03.jpg","2025-04.jpg","2025-05.jpeg","2025-06.jpg","2025-07.jpg","2025-08.JPG"]},{year:2024,files:["2024-01.jpg","2024-02.jpg","2024-03.jpg","2024-04.JPEG","2024-05.JPG","2024-06.jpg","2024-07.JPG","2024-08.jpg","2024-09.jpg","2024-10.jpg"]},{year:2023,files:["2023-01.jpg","2023-02.jpg","2023-03.JPG","2023-04.jpg","2023-05.JPG","2023-06.JPG","2023-07.JPG","2023-08.jpg"]},{year:2022,files:["2022-01.JPG","2022-02.JPG","2022-03.JPG"]},{year:2019,files:["2019-01.JPG"]},{year:2018,files:["2018-01.jpg"]},{year:2016,files:["2016-01.PNG"]},{year:2015,files:["2015-01.JPG","2015-02.JPG","2015-03.JPG","2015-04.JPG","2015-05.JPG","2015-06.JPG","2015-07.JPG","2015-08.JPG","2015-09.JPG","2015-10.JPG","2015-11.JPG"]}].map(({year:t,files:i})=>{const l=i.map((n,p)=>`<div class="gallery-year__item fade-in fade-in--delay-${p%4+1}">
-            <img src="/image/Gallery/${n}" alt="${t}" loading="lazy" />
+  `}function G(a){const r=[{year:2026,files:["2026-01.JPG","2026-02.JPG","2026-03.jpg"]},{year:2025,files:["2025-02.jpg","2025-03.jpg","2025-04.jpg","2025-05.jpeg","2025-06.jpg","2025-07.jpg","2025-08.JPG"]},{year:2024,files:["2024-01.jpg","2024-02.jpg","2024-03.jpg","2024-04.JPEG","2024-05.JPG","2024-06.jpg","2024-07.JPG","2024-08.jpg","2024-09.jpg","2024-10.jpg"]},{year:2023,files:["2023-01.jpg","2023-02.jpg","2023-03.JPG","2023-04.jpg","2023-05.JPG","2023-06.JPG","2023-07.JPG","2023-08.jpg"]},{year:2022,files:["2022-01.JPG","2022-02.JPG","2022-03.JPG"]},{year:2019,files:["2019-01.JPG"]},{year:2018,files:["2018-01.jpg"]},{year:2016,files:["2016-01.PNG"]},{year:2015,files:["2015-01.JPG","2015-02.JPG","2015-03.JPG","2015-04.JPG","2015-05.JPG","2015-06.JPG","2015-07.JPG","2015-08.JPG","2015-09.JPG","2015-10.JPG","2015-11.JPG"]}].map(({year:t,files:i})=>{const l=i.map((o,p)=>`<div class="gallery-year__item fade-in fade-in--delay-${p%4+1}">
+            <img src="/image/Gallery/${o}" alt="${t}" loading="lazy" />
           </div>`).join("");return`
       <div class="gallery-year">
         <div class="gallery-year__header fade-in">
@@ -733,7 +782,7 @@
       <button class="gallery-modal__close" id="gallery-modal-close">✕</button>
       <img class="gallery-modal__img" id="gallery-modal-img" src="" alt="" />
     </div>
-  `}function G(){const a=document.getElementById("gallery-grid"),e=document.getElementById("gallery-modal"),s=document.getElementById("gallery-modal-img"),r=document.getElementById("gallery-modal-close");if(!a||!e)return;a.addEventListener("click",i=>{const l=i.target.closest(".gallery-year__item");if(!l)return;const n=l.querySelector("img");n&&(s.src=n.src,s.alt=n.alt,e.classList.add("gallery-modal--open"),document.body.style.overflow="hidden")});const t=()=>{e.classList.remove("gallery-modal--open"),document.body.style.overflow=""};r.addEventListener("click",t),e.addEventListener("click",i=>{i.target===e&&t()}),document.addEventListener("keydown",i=>{i.key==="Escape"&&t()})}function P(a){const e=Object.entries(a.contact.subjectOptions).map(([s,r])=>`<option value="${s}">${r}</option>`).join("");return`
+  `}function P(){const a=document.getElementById("gallery-grid"),e=document.getElementById("gallery-modal"),s=document.getElementById("gallery-modal-img"),r=document.getElementById("gallery-modal-close");if(!a||!e)return;a.addEventListener("click",i=>{const l=i.target.closest(".gallery-year__item");if(!l)return;const o=l.querySelector("img");o&&(s.src=o.src,s.alt=o.alt,e.classList.add("gallery-modal--open"),document.body.style.overflow="hidden")});const t=()=>{e.classList.remove("gallery-modal--open"),document.body.style.overflow=""};r.addEventListener("click",t),e.addEventListener("click",i=>{i.target===e&&t()}),document.addEventListener("keydown",i=>{i.key==="Escape"&&t()})}function L(a){const e=Object.entries(a.contact.subjectOptions).map(([s,r])=>`<option value="${s}">${r}</option>`).join("");return`
     <!-- Page Hero -->
     <section class="page-hero">
       <div class="page-hero__bg" style="background-image: url('/image/Contact/hero.JPG');"></div>
@@ -783,4 +832,4 @@
         </form>
       </div>
     </section>
-  `}let c=localStorage.getItem("gemgraphy-lang")||"ja",d={};const E={"#/":m,"#/soshoku-sho":k,"#/gemgraphy":w,"#/beadsgraphy":j,"#/artist":T,"#/gallery":B,"#/contact":P};async function _(a){try{d=await(await fetch(`/locales/${a}.json`)).json()}catch(e){console.error("Failed to load translations:",e)}}function g(){c=c==="ja"?"en":"ja",localStorage.setItem("gemgraphy-lang",c),document.documentElement.setAttribute("data-lang",c),document.documentElement.setAttribute("lang",c),_(c).then(()=>v())}function L(){return window.location.hash||"#/"}function v(){const a=L(),e=E[a]||m;document.title=d.site?.title||"Gemgraphy";const s=document.getElementById("site-header");if(s){s.className="header",s.innerHTML=y(d,a),f();const l=document.getElementById("lang-toggle");l&&l.addEventListener("click",g)}const r=document.getElementById("mobile-nav");if(r){r.innerHTML=u(d),$();const l=document.getElementById("lang-toggle-mobile");l&&l.addEventListener("click",g)}const t=document.getElementById("page-content");t&&(t.className="page-transition",t.innerHTML=e(d),requestAnimationFrame(()=>{requestAnimationFrame(()=>{t.classList.add("page-transition--visible")})}),a==="#/gallery"&&G(),a==="#/contact"&&O(),x());const i=document.getElementById("site-footer");i&&(i.className="footer",i.innerHTML=b(d)),window.scrollTo(0,0)}async function S(){document.documentElement.setAttribute("data-lang",c),document.documentElement.setAttribute("lang",c),await _(c),v()}function O(){const a=document.getElementById("contact-form");a&&a.addEventListener("submit",async e=>{e.preventDefault();const s=a.querySelector('button[type="submit"]'),r=s.textContent;s.disabled=!0,s.textContent="送信中...";const t=new FormData(a);try{if((await fetch("https://formsubmit.co/ajax/gemgraphy@outlook.jp",{method:"POST",headers:{Accept:"application/json"},body:t})).ok)a.style.display="none",document.getElementById("contact-success").style.display="block";else throw new Error}catch{s.disabled=!1,s.textContent=r,alert("送信に失敗しました。時間をおいて再度お試しください。")}})}window.addEventListener("hashchange",v);S();
+  `}let n=localStorage.getItem("gemgraphy-lang")||"ja",d={};const E={"#/":m,"#/soshoku-sho":k,"#/gemgraphy":w,"#/beadsgraphy":j,"#/association":T,"#/artist":B,"#/gallery":G,"#/contact":L};async function _(a){try{d=await(await fetch(`/locales/${a}.json`)).json()}catch(e){console.error("Failed to load translations:",e)}}function g(){n=n==="ja"?"en":"ja",localStorage.setItem("gemgraphy-lang",n),document.documentElement.setAttribute("data-lang",n),document.documentElement.setAttribute("lang",n),_(n).then(()=>v())}function S(){return window.location.hash||"#/"}function v(){const a=S(),e=E[a]||m;document.title=d.site?.title||"Gemgraphy";const s=document.getElementById("site-header");if(s){s.className="header",s.innerHTML=y(d,a),f();const l=document.getElementById("lang-toggle");l&&l.addEventListener("click",g)}const r=document.getElementById("mobile-nav");if(r){r.innerHTML=u(d),$();const l=document.getElementById("lang-toggle-mobile");l&&l.addEventListener("click",g)}const t=document.getElementById("page-content");t&&(t.className="page-transition",t.innerHTML=e(d),requestAnimationFrame(()=>{requestAnimationFrame(()=>{t.classList.add("page-transition--visible")})}),a==="#/gallery"&&P(),a==="#/contact"&&I(),x());const i=document.getElementById("site-footer");i&&(i.className="footer",i.innerHTML=b(d)),window.scrollTo(0,0)}async function O(){document.documentElement.setAttribute("data-lang",n),document.documentElement.setAttribute("lang",n),await _(n),v()}function I(){const a=document.getElementById("contact-form");a&&a.addEventListener("submit",async e=>{e.preventDefault();const s=a.querySelector('button[type="submit"]'),r=s.textContent;s.disabled=!0,s.textContent="送信中...";const t=new FormData(a);try{if((await fetch("https://formsubmit.co/ajax/gemgraphy@outlook.jp",{method:"POST",headers:{Accept:"application/json"},body:t})).ok)a.style.display="none",document.getElementById("contact-success").style.display="block";else throw new Error}catch{s.disabled=!1,s.textContent=r,alert("送信に失敗しました。時間をおいて再度お試しください。")}})}window.addEventListener("hashchange",v);O();

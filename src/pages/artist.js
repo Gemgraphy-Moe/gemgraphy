@@ -80,7 +80,7 @@ export function renderArtist(t) {
   return `
     <!-- Hero -->
     <section class="hero hero--page hero--artist">
-      <div class="hero__bg" style="background-image: url('https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=1920&q=80');"></div>
+      <div class="hero__bg" style="background-image: url('${import.meta.env.BASE_URL}image/Profile/artist-hero2.jpg');"></div>
       <div class="hero__overlay"></div>
       <div class="hero__content">
         <p class="text-overline" style="margin-bottom: var(--space-sm); color: var(--color-accent-light);">${a.heroTitleSub}</p>

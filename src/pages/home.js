@@ -36,7 +36,7 @@ export function renderHome(t) {
         <div class="pillars">
           <a href="#/soshoku-sho" class="pillar fade-in fade-in--delay-1">
             <div class="pillar__image-wrap">
-              <img src="${import.meta.env.BASE_URL}image/top/soshoku-sho.JPG" alt="装飾書" />
+              <img src="${import.meta.env.BASE_URL}image/top/soshoku-sho.JPG" alt="装飾書®" />
             </div>
             <p class="text-overline pillar__overline">${t.home.pillar1Overline}</p>
             <h3 class="heading-3 pillar__title">${t.home.pillar1Title}</h3>
@@ -44,7 +44,7 @@ export function renderHome(t) {
           </a>
           <a href="#/gemgraphy" class="pillar fade-in fade-in--delay-2">
             <div class="pillar__image-wrap">
-              <img src="${import.meta.env.BASE_URL}image/top/gemgraphy.JPG" alt="Gemgraphy" />
+              <img src="${import.meta.env.BASE_URL}image/top/gemgraphy.JPG" alt="Gemgraphy®" />
             </div>
             <p class="text-overline pillar__overline">${t.home.pillar2Overline}</p>
             <h3 class="heading-3 pillar__title">${t.home.pillar2Title}</h3>

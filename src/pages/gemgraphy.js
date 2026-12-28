@@ -79,7 +79,7 @@ export function renderGemgraphy(t) {
     <!-- Photo Break -->
     <section class="photo-break photo-break--tall fade-in">
       <div class="photo-break__image">
-        <img src="${import.meta.env.BASE_URL}image/Gemgraphy/gemgraphy-01.JPG" alt="Gemgraphy" loading="lazy" />
+        <img src="${import.meta.env.BASE_URL}image/Gemgraphy/gemgraphy-01.JPG" alt="Gemgraphy®" loading="lazy" />
       </div>
     </section>
 
