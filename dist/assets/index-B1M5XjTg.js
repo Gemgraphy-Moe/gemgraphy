@@ -391,7 +391,7 @@
     <!-- Photo Break -->
     <section class="photo-break photo-break--tall fade-in">
       <div class="photo-break__image">
-        <img src="/image/Gemgraphy/gemgraphy-03.JPEG" alt="制作" loading="lazy" />
+        <img src="/image/Contact/hero.JPG" alt="Gemgraphy®「咲く」" loading="lazy" />
       </div>
     </section>
 
